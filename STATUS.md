@@ -51,7 +51,7 @@ After M0 comes **M1: content**, starting with theme 1 *Wie ben je?* and the i18n
    If anything in the ticket is unclear or conflicts with the repo, stop and ask me before guessing.
    When done, give me the PR description using the PR template.
    ```
-3. Paste the PR description into the planning chat for review.
+3. Tell the planning chat "review". Claude reads the PRs straight from GitHub and runs an **eng review** and a **code review** on every one.
 4. Merge on GitHub with **Squash and merge**.
 
 ## Decisions log
@@ -68,6 +68,8 @@ After M0 comes **M1: content**, starting with theme 1 *Wie ben je?* and the i18n
 - 2026-12-03: Licences: MIT for the code, CC BY-NC-SA for the lesson content. Repo stays public; private material goes in a gitignored `private/` folder, with a backup in the claude.ai Project.
 - 2026-12-03: Content is original but aligned with Link+ themes, word lists and grammar order. No copied course text (not Link+, not the Delftse Methode). v1 lessons get reused where they are original writing (DA-009 export, then review).
 - 2026-12-03: Audio via Azure TTS (a female and a male voice for Anna and Tom). Claude drafts lessons, Enes reviews, a native speaker spot-checks.
+- 2026-12-03: Every PR gets two reviews in the planning chat before merge: an **eng review** (fits the ticket and architecture, risk, security, tests, dependencies) and a **code review** (line-by-line bugs, edge cases, standards). Verdict: approve or changes requested.
+- 2026-12-03: No AI attribution in commits or PRs (no Co-Authored-By, no "Generated with Claude Code").
 - 2026-12-03: Claude Code (preferably in the Claude desktop app) does all coding. The planning chat writes tickets, reviews PRs and keeps the docs and STATUS.md current.
 
 ## Open items / reminders
