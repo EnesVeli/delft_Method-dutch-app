@@ -18,6 +18,8 @@ Ticket IDs: `DA-###`. Each ticket follows the template in `CLAUDE.md` (local onl
 | DA-005 | Supabase local setup, first migration (all tables + RLS), `.env.example` | M |
 | DA-006 | Design tokens: port the *Delft Dutch* design system `tokens.json` to `src/styles/tokens.css` + Tailwind `@theme` | M |
 | DA-007 | UI primitives from the design system: Button, ThemeTile, WeeklyGoalRing, AnswerOption, FeedbackSheet, WordTile, LessonBar | L |
+| DA-008 | Upgrade Next.js to a patched 16.x (security advisories). Runs before DA-004 | S |
+| DA-009 | Export the v1 lessons from MongoDB to `private/` for a reuse review | S |
 
 ## M1 · Content pipeline
 *Goal: lessons as validated code.*
@@ -27,6 +29,7 @@ Ticket IDs: `DA-###`. Each ticket follows the template in `CLAUDE.md` (local onl
 | DA-010 | Zod content schemas + loader (`src/content`) | M |
 | DA-011 | `npm run content:check` validation script, wired into CI | S |
 | DA-012 | Theme 1 *Wie ben je?*: full content (words, 4 lessons, check) | M |
+| DA-013 | i18n foundation: all UI text in message files (9 languages planned), `lang="nl"` + `translate="no"` on Dutch content, right-to-left layout support for Arabic | M |
 
 ## M2 · Lesson player
 *Goal: complete a lesson end to end.*
@@ -46,6 +49,7 @@ Ticket IDs: `DA-###`. Each ticket follows the template in `CLAUDE.md` (local onl
 | DA-031 | Persist lesson progress + activity | M |
 | DA-032 | "Save your progress": magic-link and Google `linkIdentity` | M |
 | DA-033 | RLS tests (another user cannot read or write your rows) | S |
+| DA-034 | Cloudflare Turnstile on guest sign-in; automatic cleanup of guest accounts inactive for 90 days | M |
 
 ## M4 · Review (SRS)
 | ID | Ticket | Size |
@@ -78,6 +82,9 @@ Ticket IDs: `DA-###`. Each ticket follows the template in `CLAUDE.md` (local onl
 | DA-072 | Accessibility audit (WCAG 2.2 AA), keyboard play | M |
 | DA-073 | A1 checkpoint | M |
 | DA-074 | Landing page + production deploy | M |
+| DA-075 | Privacy page + "delete my data" in the profile (GDPR) | M |
+| DA-076 | Sentry (errors) + Vercel Web Analytics (cookie-free) | S |
+| DA-077 | UI translations: nl, en, ru, tr, zh-Hans, hi, ar, uk, pl (AI-translated, native spot-check before each goes live) | M |
 
 ## M8 · A2
 Themes 11–20, progressive unlocks (*Snel!*, free production), A2 checkpoint.
