@@ -9,6 +9,7 @@
 | Framework | **Next.js 16** (App Router, React 19, TypeScript strict) | Server components, file routing, Vercel deploys |
 | Styling | **Tailwind CSS v4** with design tokens | One source of truth for colors, type and spacing |
 | Database & auth | **Supabase** (Postgres + Auth + Row Level Security) | Relational data fits progress and SRS; anonymous auth enables guest mode |
+| i18n | **next-intl**, with messages in `messages/<locale>.json` | App Router support, typed messages, right-to-left via `dir` |
 | Validation | **Zod** | Shared schemas for content, API input and forms |
 | Spaced repetition | **ts-fsrs** | FSRS is a modern, well-researched scheduler (better than SM-2) |
 | Audio | Pre-generated MP3s (v2.1), Web Speech API fallback | Browser TTS quality for nl-NL varies by device |
@@ -94,6 +95,22 @@ activity          (user_id, day date, xp int, lessons int, reviews int, PK(user_
 3. A *"Save your progress"* prompt appears after the first completed theme, not before.
 4. The learner links an email (magic link) or Google via `linkIdentity`, keeping the same user ID and all progress.
 
+## Internationalisation (i18n)
+
+- UI locales: `nl`, `en`, `ru`, `tr`, `zh-Hans`, `hi`, `ar`, `uk`, `pl`. The default is `en`; the learner picks the help language (saved as `profiles.ui_language`).
+- All UI text lives in `messages/<locale>.json`, never inline in components. Word meanings in `content/` carry one translation per locale.
+- Translations are generated once with AI and committed as files. They are never translated live in the browser.
+- Dutch lesson text is marked `lang="nl"` and `translate="no"`, so browser auto-translate never touches the Dutch being learned.
+- Arabic sets `dir="rtl"`. Layouts use logical CSS properties (`ms-`/`me-`, `start`/`end`) so they mirror automatically.
+
+## Privacy (GDPR)
+
+- Supabase projects live in an **EU region (Frankfurt)**.
+- Only functional cookies (the login session) and cookie-free analytics (Vercel Web Analytics), so **no cookie banner** is needed.
+- A privacy page explains what is stored and why. "Delete my data" in the profile removes the account and all its rows (cascade).
+- Guest accounts inactive for 90 days are deleted automatically.
+- Guest sign-in is protected by Cloudflare Turnstile, so bots can't mass-create accounts.
+
 ## Security checklist
 
 - [ ] RLS enabled and tested on every table
@@ -101,11 +118,15 @@ activity          (user_id, day date, xp int, lessons int, reviews int, PK(user_
 - [ ] All route handlers and server actions validate input with Zod
 - [ ] No admin routes (content goes through PRs)
 - [ ] `.env.local` in `.gitignore`; `.env.example` committed
+- [ ] Turnstile on anonymous sign-in, plus 90-day guest cleanup
+- [ ] "Delete my data" removes every row of the user
 
 ## Environments
 
 | Env | URL | Supabase project |
 |---|---|---|
 | Local | `localhost:3000` | Local Supabase via the CLI (`supabase start`) |
-| Preview | Vercel preview per PR | `dutch-app-dev` |
-| Production | TBD domain | `dutch-app-prod` |
+| Preview | Vercel preview per PR | `dutch-app-dev` (EU, Frankfurt) |
+| Production | TBD domain | `dutch-app-prod` (EU, Frankfurt) |
+
+All services run on free tiers: GitHub, Vercel Hobby, Supabase Free (2 projects, which pause after a week without use), Azure TTS F0, Turnstile, Sentry and Vercel Analytics.

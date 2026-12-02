@@ -56,4 +56,5 @@ Lesson themes follow the everyday-topic structure common to NT2 courses. All tex
 
 ## License
 
-TBD
+- **Code:** [MIT](LICENSE)
+- **Lesson content** (`content/`): [CC BY-NC-SA 4.0](content/LICENSE.md)

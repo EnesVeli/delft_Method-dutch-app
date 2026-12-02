@@ -50,6 +50,7 @@ Ticket IDs: `DA-###`. Each ticket follows the template in `CLAUDE.md` (local onl
 | DA-032 | "Save your progress": magic-link and Google `linkIdentity` | M |
 | DA-033 | RLS tests (another user cannot read or write your rows) | S |
 | DA-034 | Cloudflare Turnstile on guest sign-in; automatic cleanup of guest accounts inactive for 90 days | M |
+| DA-035 | Cloud Supabase projects (dev and prod, EU Frankfurt) + Vercel environment variables for preview and production | S |
 
 ## M4 · Review (SRS)
 | ID | Ticket | Size |
@@ -85,9 +86,22 @@ Ticket IDs: `DA-###`. Each ticket follows the template in `CLAUDE.md` (local onl
 | DA-075 | Privacy page + "delete my data" in the profile (GDPR) | M |
 | DA-076 | Sentry (errors) + Vercel Web Analytics (cookie-free) | S |
 | DA-077 | UI translations: nl, en, ru, tr, zh-Hans, hi, ar, uk, pl (AI-translated, native spot-check before each goes live) | M |
+| DA-078 | Tablet and desktop layouts (phone-first designs scaled up: theme map grid, centred lesson column) | M |
+
+## Maintenance (any time)
+| ID | Ticket | Size |
+|---|---|---|
+| DA-090 | Upgrade ESLint 9 → current major (deprecated), fix the dev-only `npm audit` warnings | S |
 
 ## M8 · A2
 Themes 11–20, progressive unlocks (*Snel!*, free production), A2 checkpoint.
+
+## Backlog (after launch)
+- Placement test, so learners can skip themes they already know
+- Opt-in reminders (web push)
+- Data export (GDPR access request) in the profile
+- Installable app store versions (TWA / Capacitor), if the PWA isn't enough
+- KNM module
 
 ---
 

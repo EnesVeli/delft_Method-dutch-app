@@ -42,7 +42,7 @@ A free, gamified web app that takes complete beginners from **A0 to A2 Dutch** t
 - Spaced-repetition review deck
 - Theme map with mastery, weekly goal, XP
 - Guest mode with optional account to sync progress
-- English as the UI and support language (more languages later)
+- Interface in 9 languages: Dutch, English, Russian, Turkish, Simplified Chinese, Hindi, Arabic (right to left), Ukrainian, Polish. English goes live first, and each other language goes live once a native speaker has checked it
 - Installable PWA with offline lessons
 
 ## Out of scope (for now)

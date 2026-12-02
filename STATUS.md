@@ -1,7 +1,7 @@
 # Project status: start here
 
 > The "where did we leave off" file. Updated at the end of every working session.
-> **Last updated:** 2026-12-03
+> **Last updated:** 2026-12-03 (evening)
 
 ## In one sentence
 We're rebuilding the Dutch app from scratch as **v2**: a gamified A0–A2 learning app (Next.js + Supabase, original lessons on the 20 Link+ themes, Delft-tile design). v1 stays live until v2 is ready.
@@ -32,10 +32,10 @@ We're rebuilding the Dutch app from scratch as **v2**: a gamified A0–A2 learni
 |---|---|---|
 | DA-001 | v1 tagged, `v2` branch with docs only | ✅ Done |
 | DA-002 | Next.js 16 scaffold (Node 24) | ✅ Merged (PR #1) |
-| DA-003 | Test setup: Vitest + Playwright | ✅ Approved, merge PR #2 |
-| DA-008 | Upgrade Next.js (security fixes) | ⏭ **Next** |
+| DA-003 | Test setup: Vitest + Playwright | ✅ Merged (PR #2) |
+| DA-008 | Upgrade Next.js (security fixes) | 🔨 In progress (Claude Code, phase 1) |
 | DA-004 | CI on GitHub Actions | ⬜ after DA-008 |
-| DA-009 | Export the v1 lessons for review | ⬜ any time |
+| DA-009 | Export the v1 lessons for review | 🔨 In progress (phase 1) |
 | DA-005 | Supabase schema + security rules (needs Docker Desktop) | ⬜ |
 | DA-006 | Design tokens + fonts | ⬜ |
 | DA-007 | UI components | ⬜ |
@@ -74,6 +74,7 @@ After M0 comes **M1: content**, starting with theme 1 *Wie ben je?* and the i18n
 
 ## Open items / reminders
 - ESLint 9 is deprecated, and there are dev-only `npm audit` warnings. Plan an ESLint upgrade ticket after M0.
+- **Enes:** confirm the copyright name in `LICENSE` and `content/LICENSE.md` ("Enes Veli Yigit").
 - Check "Delft Dutch" for trademark conflicts (it's close to *Delftse Methode*) before buying a domain.
 - Find beta testers (VU NT2 classmates) for around theme 5.
 - Once DA-005 and DA-030 land, the Vercel preview needs Supabase environment variables.
