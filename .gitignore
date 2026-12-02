@@ -45,3 +45,7 @@ CLAUDE.md
 CLAUDE.local.md
 AGENTS.md
 .claude/
+
+# playwright
+/test-results/
+/playwright-report/
