@@ -49,3 +49,6 @@ AGENTS.md
 # playwright
 /test-results/
 /playwright-report/
+
+# Local-only material (not for the public repo)
+private/
