@@ -1,0 +1,142 @@
+/* GENERATED from docs/design-system/tokens.json by npm run tokens. Do not edit. */
+
+:root {
+  --surface: #f5f7fb;
+  --surface-raised: #ffffff;
+  --line: #d6dce9;
+  --line-strong: #7b88a6;
+  --ink: #14213d;
+  --ink-muted: #4b5672;
+  --delft: #1f4e9c;
+  --delft-deep: #12306b;
+  --delft-soft: #e2e9f7;
+  --on-delft: #ffffff;
+  --biscuit: #eee7db;
+  --biscuit-line: #cfc3ae;
+  --oranje: #f2711c;
+  --on-oranje: #14213d;
+  --oranje-text: #b54708;
+  --correct: #0b6e69;
+  --correct-soft: #dcf2ef;
+  --incorrect: #b42318;
+  --incorrect-soft: #fbe4e1;
+  --shadow-press: 0 4px 0 #12306b;
+  --shadow-press-neutral: 0 3px 0 #d6dce9;
+  --shadow-sheet: 0 -8px 24px rgba(20, 33, 61, 0.10);
+
+  --focus: var(--delft);
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --radius-tile: 6px;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+
+  --font-family-display: "Bricolage Grotesque", "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  --font-family-sans: "Atkinson Hyperlegible", "Segoe UI", system-ui, -apple-system, sans-serif;
+
+  --type-display-xl-family: var(--font-display);
+  --type-display-xl-size: 48px;
+  --type-display-xl-line-height: 52px;
+  --type-display-xl-weight: 700;
+  --type-display-xl-tracking: -0.02em;
+  --type-display-lg-family: var(--font-display);
+  --type-display-lg-size: 32px;
+  --type-display-lg-line-height: 38px;
+  --type-display-lg-weight: 700;
+  --type-display-lg-tracking: -0.015em;
+  --type-title-family: var(--font-display);
+  --type-title-size: 22px;
+  --type-title-line-height: 28px;
+  --type-title-weight: 600;
+  --type-title-tracking: normal;
+  --type-stat-family: var(--font-display);
+  --type-stat-size: 28px;
+  --type-stat-line-height: 32px;
+  --type-stat-weight: 700;
+  --type-stat-tracking: normal;
+  --type-lesson-text-family: var(--font-sans);
+  --type-lesson-text-size: 20px;
+  --type-lesson-text-line-height: 32px;
+  --type-lesson-text-weight: 400;
+  --type-lesson-text-tracking: normal;
+  --type-body-family: var(--font-sans);
+  --type-body-size: 16px;
+  --type-body-line-height: 24px;
+  --type-body-weight: 400;
+  --type-body-tracking: normal;
+  --type-body-strong-family: var(--font-sans);
+  --type-body-strong-size: 16px;
+  --type-body-strong-line-height: 24px;
+  --type-body-strong-weight: 700;
+  --type-body-strong-tracking: normal;
+  --type-caption-family: var(--font-sans);
+  --type-caption-size: 14px;
+  --type-caption-line-height: 20px;
+  --type-caption-weight: 400;
+  --type-caption-tracking: normal;
+  --type-label-family: var(--font-sans);
+  --type-label-size: 12px;
+  --type-label-line-height: 16px;
+  --type-label-weight: 700;
+  --type-label-tracking: 0.08em;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --surface: #0e1526;
+    --surface-raised: #172036;
+    --line: #2c3858;
+    --line-strong: #6f7fa3;
+    --ink: #e8edf7;
+    --ink-muted: #a7b2ca;
+    --delft: #86aaf0;
+    --delft-deep: #5b84d6;
+    --delft-soft: #1c2c4f;
+    --on-delft: #0e1526;
+    --biscuit: #2a2621;
+    --biscuit-line: #4a4239;
+    --oranje: #f59048;
+    --on-oranje: #0e1526;
+    --oranje-text: #f8ab70;
+    --correct: #5fd0c5;
+    --correct-soft: #0f3532;
+    --incorrect: #ff8f85;
+    --incorrect-soft: #3d1a17;
+    --shadow-press: 0 4px 0 #3c62ad;
+    --shadow-press-neutral: 0 3px 0 #2c3858;
+    --shadow-sheet: 0 -8px 24px rgba(0, 0, 0, 0.45);
+  }
+}
+
+:root[data-theme="dark"] {
+  --surface: #0e1526;
+  --surface-raised: #172036;
+  --line: #2c3858;
+  --line-strong: #6f7fa3;
+  --ink: #e8edf7;
+  --ink-muted: #a7b2ca;
+  --delft: #86aaf0;
+  --delft-deep: #5b84d6;
+  --delft-soft: #1c2c4f;
+  --on-delft: #0e1526;
+  --biscuit: #2a2621;
+  --biscuit-line: #4a4239;
+  --oranje: #f59048;
+  --on-oranje: #0e1526;
+  --oranje-text: #f8ab70;
+  --correct: #5fd0c5;
+  --correct-soft: #0f3532;
+  --incorrect: #ff8f85;
+  --incorrect-soft: #3d1a17;
+  --shadow-press: 0 4px 0 #3c62ad;
+  --shadow-press-neutral: 0 3px 0 #2c3858;
+  --shadow-sheet: 0 -8px 24px rgba(0, 0, 0, 0.45);
+}

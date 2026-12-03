@@ -1,0 +1,33 @@
+{
+  "color": {
+    "tokens": [
+      { "name": "surface", "value": { "light": "#f5f7fb", "dark": "#0e1526" } },
+      { "name": "delft", "value": { "light": "#1f4e9c", "dark": "#86aaf0" } },
+      { "name": "focus", "value": "{delft}" }
+    ]
+  },
+  "type": {
+    "families": { "sans": "\"Atkinson Hyperlegible\", system-ui, sans-serif" },
+    "groups": [
+      {
+        "family": "sans",
+        "styles": [
+          {
+            "name": "label",
+            "fontSize": "12px",
+            "lineHeight": "16px",
+            "fontWeight": 700,
+            "letterSpacing": "0.08em"
+          }
+        ]
+      }
+    ]
+  },
+  "spacing": { "tokens": [{ "name": "space-1", "value": "4px" }] },
+  "radius": { "tokens": [{ "name": "radius-md", "value": "14px" }] },
+  "shadow": {
+    "tokens": [
+      { "name": "shadow-press", "value": { "light": "0 4px 0 #12306b", "dark": "0 4px 0 #3c62ad" } }
+    ]
+  }
+}

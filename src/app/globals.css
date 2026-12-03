@@ -1,1 +1,149 @@
 @import 'tailwindcss';
+@import '../styles/tokens.css';
+
+/*
+ * Fonts: next/font sets --font-bricolage-grotesque and --font-atkinson-hyperlegible on <html>;
+ * the stacks from tokens.json follow as fallbacks.
+ */
+:root {
+  --font-display: var(--font-bricolage-grotesque), var(--font-family-display);
+  --font-sans: var(--font-atkinson-hyperlegible), var(--font-family-sans);
+}
+
+/*
+ * Token names like --radius-md and --shadow-press already sit in Tailwind's namespaces, so the
+ * mapping below looks circular. `inline` makes Tailwind write the value (var(--radius-md)) into
+ * each utility instead of declaring its own variable, so tokens.css stays the only definition.
+ */
+@theme inline {
+  --color-*: initial;
+  --color-surface: var(--surface);
+  --color-surface-raised: var(--surface-raised);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-ink: var(--ink);
+  --color-ink-muted: var(--ink-muted);
+  --color-delft: var(--delft);
+  --color-delft-deep: var(--delft-deep);
+  --color-delft-soft: var(--delft-soft);
+  --color-on-delft: var(--on-delft);
+  --color-biscuit: var(--biscuit);
+  --color-biscuit-line: var(--biscuit-line);
+  --color-oranje: var(--oranje);
+  --color-on-oranje: var(--on-oranje);
+  --color-oranje-text: var(--oranje-text);
+  --color-correct: var(--correct);
+  --color-correct-soft: var(--correct-soft);
+  --color-incorrect: var(--incorrect);
+  --color-incorrect-soft: var(--incorrect-soft);
+  --color-focus: var(--focus);
+  --color-transparent: transparent;
+  --color-current: currentColor;
+
+  --font-display: var(--font-display);
+  --font-sans: var(--font-sans);
+
+  /* Tailwind multiplies --spacing (p-3 = 3 × 4px), so the 4px step reproduces space-1…space-12. */
+  --spacing: var(--space-1);
+
+  --radius-*: initial;
+  --radius-tile: var(--radius-tile);
+  --radius-sm: var(--radius-sm);
+  --radius-md: var(--radius-md);
+  --radius-lg: var(--radius-lg);
+  --radius-pill: var(--radius-pill);
+
+  --shadow-*: initial;
+  --shadow-press: var(--shadow-press);
+  --shadow-press-neutral: var(--shadow-press-neutral);
+  --shadow-sheet: var(--shadow-sheet);
+}
+
+/* Type styles from tokens.json. Each sets family, size, line height, weight and tracking. */
+@utility text-display-xl {
+  font-family: var(--type-display-xl-family);
+  font-size: var(--type-display-xl-size);
+  line-height: var(--type-display-xl-line-height);
+  font-weight: var(--type-display-xl-weight);
+  letter-spacing: var(--type-display-xl-tracking);
+}
+
+@utility text-display-lg {
+  font-family: var(--type-display-lg-family);
+  font-size: var(--type-display-lg-size);
+  line-height: var(--type-display-lg-line-height);
+  font-weight: var(--type-display-lg-weight);
+  letter-spacing: var(--type-display-lg-tracking);
+}
+
+@utility text-title {
+  font-family: var(--type-title-family);
+  font-size: var(--type-title-size);
+  line-height: var(--type-title-line-height);
+  font-weight: var(--type-title-weight);
+  letter-spacing: var(--type-title-tracking);
+}
+
+@utility text-stat {
+  font-family: var(--type-stat-family);
+  font-size: var(--type-stat-size);
+  line-height: var(--type-stat-line-height);
+  font-weight: var(--type-stat-weight);
+  letter-spacing: var(--type-stat-tracking);
+}
+
+/* tokens.json calls this style `lesson-text`; the ticket names the utility `text-lesson`. */
+@utility text-lesson {
+  font-family: var(--type-lesson-text-family);
+  font-size: var(--type-lesson-text-size);
+  line-height: var(--type-lesson-text-line-height);
+  font-weight: var(--type-lesson-text-weight);
+  letter-spacing: var(--type-lesson-text-tracking);
+}
+
+@utility text-body {
+  font-family: var(--type-body-family);
+  font-size: var(--type-body-size);
+  line-height: var(--type-body-line-height);
+  font-weight: var(--type-body-weight);
+  letter-spacing: var(--type-body-tracking);
+}
+
+@utility text-body-strong {
+  font-family: var(--type-body-strong-family);
+  font-size: var(--type-body-strong-size);
+  line-height: var(--type-body-strong-line-height);
+  font-weight: var(--type-body-strong-weight);
+  letter-spacing: var(--type-body-strong-tracking);
+}
+
+@utility text-caption {
+  font-family: var(--type-caption-family);
+  font-size: var(--type-caption-size);
+  line-height: var(--type-caption-line-height);
+  font-weight: var(--type-caption-weight);
+  letter-spacing: var(--type-caption-tracking);
+}
+
+@utility text-label {
+  font-family: var(--type-label-family);
+  font-size: var(--type-label-size);
+  line-height: var(--type-label-line-height);
+  font-weight: var(--type-label-weight);
+  letter-spacing: var(--type-label-tracking);
+  text-transform: uppercase;
+}
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme='light']) {
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme='dark'] {
+    color-scheme: dark;
+  }
+}
