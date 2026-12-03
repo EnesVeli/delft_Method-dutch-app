@@ -1,5 +1,7 @@
 # Delft Dutch
 
+[![CI](https://github.com/EnesVeli/delft_Method-dutch-app/actions/workflows/ci.yml/badge.svg?branch=v2)](https://github.com/EnesVeli/delft_Method-dutch-app/actions/workflows/ci.yml)
+
 A free, gamified web app for learning Dutch from **A0 to A2**, with short, story-driven lessons about everyday life in the Netherlands.
 
 > **Status:** v2 in development. The v1 prototype is tagged [`v1-legacy`](../../tree/v1-legacy).
@@ -20,6 +22,7 @@ A free, gamified web app for learning Dutch from **A0 to A2**, with short, story
 git clone https://github.com/EnesVeli/delft_Method-dutch-app.git
 cd delft_Method-dutch-app
 npm install
+npx playwright install chromium   # one-time: browser for e2e tests
 cp .env.example .env.local     # fill in the values printed by `supabase start`
 supabase start                 # local Postgres + Auth
 npm run dev                    # http://localhost:3000
